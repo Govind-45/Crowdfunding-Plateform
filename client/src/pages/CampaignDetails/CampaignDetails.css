@@ -1,0 +1,231 @@
+/* ===========================
+   CAMPAIGN DETAILS
+=========================== */
+
+.campaign-details{
+
+    min-height:100vh;
+
+    background:#f5f7ff;
+
+    padding:130px 20px 70px;
+}
+
+.details-container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:start;
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.details-image img{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.category-badge{
+
+    display:inline-block;
+
+    background:#ecebff;
+
+    color:#6C63FF;
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+}
+
+.details-content h1{
+
+    font-size:42px;
+
+    color:#1E293B;
+
+    margin-bottom:20px;
+}
+
+.description{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+.campaign-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-bottom:30px;
+}
+
+.campaign-info p{
+
+    color:#334155;
+
+    font-size:17px;
+}
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+
+.progress-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#E5E7EB;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:30px;
+}
+
+.progress-fill{
+
+    height:100%;
+
+    background:linear-gradient(
+        135deg,
+        #6C63FF,
+        #3B82F6
+    );
+
+    transition:.5s;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.donate-btn{
+
+    border:none;
+
+    padding:16px 40px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    background:linear-gradient(
+        135deg,
+        #6C63FF,
+        #3B82F6
+    );
+
+    transition:.3s;
+}
+
+.donate-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   DONATION INPUT
+=========================== */
+
+.donation-input{
+
+    width:100%;
+
+    padding:16px 18px;
+
+    border:1px solid #D1D5DB;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+    margin-bottom:20px;
+
+    transition:.3s;
+
+    background:#fff;
+
+}
+
+.donation-input:focus{
+
+    border-color:#6C63FF;
+
+    box-shadow:0 0 0 4px rgba(108,99,255,.12);
+
+}
+
+.donate-btn{
+
+    width:100%;
+
+}
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:900px){
+
+.details-container{
+
+grid-template-columns:1fr;
+}
+
+.details-image img{
+
+height:350px;
+}
+
+.details-content h1{
+
+font-size:32px;
+}
+
+}

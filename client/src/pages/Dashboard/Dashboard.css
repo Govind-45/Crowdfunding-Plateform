@@ -1,0 +1,233 @@
+.dashboard{
+
+    min-height:100vh;
+
+    background:#f5f7ff;
+
+    padding:130px 20px 60px;
+
+}
+
+.dashboard-container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.dashboard h1{
+
+    font-size:42px;
+
+    color:#1E293B;
+
+    margin-bottom:10px;
+
+}
+
+.dashboard p{
+
+    color:#64748B;
+
+    font-size:17px;
+
+    margin-bottom:40px;
+
+}
+
+/* ===========================
+   STATS CARDS
+=========================== */
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+    margin-bottom:60px;
+
+}
+
+.dashboard-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.dashboard-card h2{
+
+    font-size:18px;
+
+    color:#64748B;
+
+    margin-bottom:15px;
+
+}
+
+.dashboard-card span{
+
+    font-size:38px;
+
+    color:#6C63FF;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   RECENT CAMPAIGNS
+=========================== */
+
+.recent-section{
+
+    margin-top:20px;
+
+}
+
+.recent-section h2{
+
+    font-size:34px;
+
+    color:#1E293B;
+
+    margin-bottom:30px;
+
+}
+
+.recent-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    background:#fff;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.recent-card:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.recent-card img{
+
+    width:220px;
+
+    height:140px;
+
+    border-radius:14px;
+
+    object-fit:cover;
+
+    flex-shrink:0;
+
+}
+
+.recent-card div{
+
+    flex:1;
+
+}
+
+.recent-card h3{
+
+    font-size:24px;
+
+    color:#1E293B;
+
+    margin-bottom:12px;
+
+}
+
+.recent-card p{
+
+    margin:8px 0;
+
+    color:#64748B;
+
+    font-size:16px;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.dashboard{
+
+    padding:110px 15px 40px;
+
+}
+
+.dashboard h1{
+
+    font-size:30px;
+
+}
+
+.dashboard-cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.recent-card{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+.recent-card img{
+
+    width:100%;
+
+    height:220px;
+
+}
+
+.recent-section h2{
+
+    font-size:28px;
+
+}
+
+}

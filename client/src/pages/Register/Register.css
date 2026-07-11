@@ -1,0 +1,181 @@
+.register-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#f5f7ff;
+
+    padding:120px 20px;
+}
+
+.register-box{
+
+    width:100%;
+
+    max-width:450px;
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    text-align:center;
+}
+
+.register-box h2{
+
+    color:#1E293B;
+
+    margin-bottom:10px;
+
+    font-size:32px;
+}
+
+.register-box p{
+
+    color:#64748B;
+
+    margin-bottom:25px;
+}
+
+.register-box form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+.register-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #D1D5DB;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:16px;
+
+    transition:.3s;
+
+    box-sizing:border-box;
+}
+
+.register-box input:focus{
+
+    border-color:#6C63FF;
+
+    box-shadow:0 0 0 3px rgba(108,99,255,.15);
+}
+
+/* Password */
+
+.password-field{
+
+    position:relative;
+
+    width:100%;
+}
+
+.password-field input{
+
+    width:100%;
+
+    padding:15px 50px 15px 15px;
+
+    box-sizing:border-box;
+}
+
+.password-toggle{
+
+    position:absolute;
+
+    top:50%;
+
+    right:18px;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:#64748B;
+
+    font-size:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:.3s;
+}
+
+.password-toggle:hover{
+
+    color:#6C63FF;
+}
+
+.register-box button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:#ffffff;
+
+    background:linear-gradient(
+        135deg,
+        #6C63FF,
+        #3B82F6
+    );
+
+    transition:.3s;
+}
+
+.register-box button:hover:not(:disabled){
+
+    transform:translateY(-3px);
+}
+
+.register-box button:disabled{
+
+    opacity:.7;
+
+    cursor:not-allowed;
+}
+
+@media(max-width:480px){
+
+.register-box{
+
+padding:30px 25px;
+}
+
+.register-box h2{
+
+font-size:28px;
+}
+
+}

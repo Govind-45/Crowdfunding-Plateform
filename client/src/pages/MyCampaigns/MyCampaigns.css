@@ -1,0 +1,186 @@
+.my-campaigns {
+
+    min-height: 100vh;
+
+    background: #f5f7ff;
+
+    padding: 130px 0 70px;
+}
+
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+.my-campaigns h1 {
+
+    font-size: 40px;
+
+    color: #1E293B;
+
+    margin-bottom: 40px;
+
+    text-align: center;
+}
+
+.campaign-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(380px, 450px));
+
+    justify-content: center;
+
+    gap: 35px;
+}
+
+.campaign-card {
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+
+    transition: .3s;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+.campaign-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .12);
+}
+
+.campaign-card img {
+
+    width: 100%;
+
+    height: 240px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.campaign-content {
+
+    padding: 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+}
+
+.campaign-content h3 {
+
+    color: #1E293B;
+
+    font-size: 28px;
+
+    margin-bottom: 12px;
+}
+
+.campaign-content p {
+
+    color: #64748B;
+
+    margin-bottom: 10px;
+
+    line-height: 1.6;
+}
+
+.campaign-actions {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 22px;
+}
+
+.campaign-actions a,
+.campaign-actions button {
+
+    flex: 1;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.view-btn {
+
+    background: #EEF2FF;
+
+    color: #4F46E5;
+}
+
+.view-btn:hover {
+
+    background: #E0E7FF;
+}
+
+.edit-btn {
+
+    background: #ECFDF5;
+
+    color: #059669;
+}
+
+.edit-btn:hover {
+
+    background: #D1FAE5;
+}
+
+.delete-btn {
+
+    background: #FEE2E2;
+
+    color: #DC2626;
+}
+
+.delete-btn:hover {
+
+    background: #FECACA;
+}
+
+@media (max-width:768px) {
+
+    .campaign-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .campaign-actions {
+
+        flex-direction: column;
+    }
+
+}

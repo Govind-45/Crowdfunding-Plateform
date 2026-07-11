@@ -1,0 +1,203 @@
+.about{
+
+    padding:100px 20px;
+
+    background:#f8f9ff;
+}
+
+.about-container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+}
+
+.about-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.about-header h2{
+
+    font-size:42px;
+
+    color:#1E293B;
+
+    margin-bottom:20px;
+}
+
+.about-header p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    color:#64748B;
+
+    line-height:1.8;
+
+    font-size:17px;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.about-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+    margin-bottom:70px;
+}
+
+.about-card{
+
+    background:#ffffff;
+
+    padding:35px 25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+}
+
+.about-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(108,99,255,.15);
+}
+
+.about-icon{
+
+    font-size:50px;
+
+    color:#6C63FF;
+
+    margin-bottom:20px;
+}
+
+.about-card h3{
+
+    color:#1E293B;
+
+    margin-bottom:15px;
+
+    font-size:22px;
+}
+
+.about-card p{
+
+    color:#64748B;
+
+    line-height:1.7;
+
+    font-size:15px;
+}
+
+/* ===========================
+   CTA
+=========================== */
+
+.about-bottom{
+
+    text-align:center;
+
+    background:linear-gradient(
+        135deg,
+        #6C63FF,
+        #3B82F6
+    );
+
+    color:#ffffff;
+
+    padding:60px 40px;
+
+    border-radius:25px;
+}
+
+.about-bottom h3{
+
+    font-size:34px;
+
+    margin-bottom:18px;
+}
+
+.about-bottom p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+    font-size:17px;
+}
+
+.about-btn{
+
+    display:inline-block;
+
+    padding:16px 35px;
+
+    background:#ffffff;
+
+    color:#6C63FF;
+
+    text-decoration:none;
+
+    border-radius:12px;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.about-btn:hover{
+
+    transform:translateY(-4px);
+
+    background:#F8FAFC;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.about{
+
+padding:70px 20px;
+}
+
+.about-header h2{
+
+font-size:34px;
+}
+
+.about-bottom{
+
+padding:45px 25px;
+}
+
+.about-bottom h3{
+
+font-size:28px;
+}
+
+}
